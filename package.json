@@ -1,0 +1,32 @@
+{
+  "name": "s3_media_store",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon dist/app.js",
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditya-kumar121001/S3_Media_Store.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Aditya-kumar121001/S3_Media_Store/issues"
+  },
+  "homepage": "https://github.com/Aditya-kumar121001/S3_Media_Store#readme",
+  "devDependencies": {
+    "@types/express": "^4.17.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^4.17.1",
+    "nodemon": "^3.1.14"
+  }
+}
